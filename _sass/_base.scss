@@ -803,7 +803,7 @@ footer.sticky-bottom {
           padding-top: 0.25rem;
           padding-bottom: 0.25rem;
           margin-left: 0;
-          text-transform: none;
+          text-transform: none !important;
 
           &:hover {
             color: var(--global-theme-color);
